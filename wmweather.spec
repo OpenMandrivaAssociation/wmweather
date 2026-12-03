@@ -1,6 +1,6 @@
 %define name	wmweather
 %define version	2.4.4
-%define release 9
+%define release 10
 
 Name: 	 	%{name}
 Summary: 	Weather docklet for WindowMaker
@@ -8,7 +8,7 @@ Version: 	%{version}
 Release: 	%{release}
 
 Source:		%{name}-%{version}.tar.bz2
-URL:		https://www.godisch.de/debian/wmweather/
+URL:		https://people.debian.org/~godisch/wmweather/
 License:	GPL
 Group:		Graphical desktop/WindowMaker
 BuildRoot:	%{_tmppath}/%{name}-buildroot
